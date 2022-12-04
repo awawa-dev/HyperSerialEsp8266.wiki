@@ -1,5 +1,5 @@
-How to compile project using Github Action and change the speed or pinout for your board.
-The process is very similar to compiling HyperSerialESP32 but with some exception:
+How to compile project using Github Action?  
+The process is very similar to compiling HyperSerialESP32 but with some exceptions:
 due to the hardware limitation of esp8266 board you can adjust only the serial port speed. 
 You cannot change the default pinout or use other advanced HyperSerialESP32 features.  
 
