@@ -5,7 +5,7 @@ You cannot change the default pinout or use other advanced HyperSerialESP32 feat
 
 1) Fork the project. You will commit all changes to your forked repository.
 
-![obraz](https://user-images.githubusercontent.com/69086569/205495715-2c8d1cfe-0895-462b-87df-b2df4e5eac88.png)
+![obraz](https://user-images.githubusercontent.com/69086569/206233775-b0d267f2-c4ef-4f29-b3e1-aa1d96280f7f.png)
 
 ---
 
