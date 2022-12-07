@@ -23,7 +23,7 @@ You cannot change the default pinout or use other advanced HyperSerialESP32 feat
 
 4) Turn on the online editor
 
-![obraz](https://user-images.githubusercontent.com/69086569/205494939-b65d830d-d98f-4439-b935-8a81732bfe0b.png)
+![obraz](https://user-images.githubusercontent.com/69086569/206236097-0bbfbd3a-c4c4-4b30-9cac-b324c4901d8b.png)
 
 ---
 
