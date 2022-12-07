@@ -11,7 +11,7 @@ You cannot change the default pinout or use other advanced HyperSerialESP32 feat
 
 2) Enable your fork Github Action
 
-![obraz](https://user-images.githubusercontent.com/69086569/205494536-a4b76c00-4475-4544-8365-b0b00d6fb8a0.png)
+![obraz](https://user-images.githubusercontent.com/69086569/206234166-959ab032-e356-478d-9ea6-8f9b217c8f4a.png)
 
 ---
 
